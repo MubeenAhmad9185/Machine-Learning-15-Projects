@@ -11,7 +11,7 @@ A collection of 15 practical Machine Learning projects implemented in Python usi
 | Course | Machine Learning |
 | Submitted By | Mubeen Ahmad |
 | Department | IT |
-| University | University of Haripur |
+| Roll-No | S24-0068 |
 
 ## About This Repository
 
