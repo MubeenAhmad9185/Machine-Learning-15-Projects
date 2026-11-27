@@ -6,7 +6,7 @@ A collection of 15 practical Machine Learning projects implemented in Python usi
 
 | Detail | Information |
 |---|---|
-| Project | Machine Learning – 15 Practical Projects |
+| Project | Machine Learning  15 Practical Projects |
 | Submitted To | Sir Adeel Ahmad |
 | Course | Machine Learning |
 | Submitted By | Mubeen Ahmad |
